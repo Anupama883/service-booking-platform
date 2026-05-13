@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Booking Platform</title>
+  <link rel="stylesheet" href="service.css">
+  <script src="service.js"></script>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>ServiceHub</h1>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#booking">Book</a></li>
+        <li><a href="#bookings">Bookings</a></li>
+        <li><a href="#login">Login</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h2>Book Trusted Home Services</h2>
+      <p>Professional services at your doorstep</p>
+      <button onclick="scrollToBooking()">Book Now</button>
+    </div>
+</header>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/995/995053.png">
+        <h3>Home Cleaning</h3>
+        <p>Starting from ₹799</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3050/3050525.png">
+        <h3>Salon at Home</h3>
+        <p>Starting from ₹999</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2933/2933245.png">
+        <h3>AC Repair</h3>
+        <p>Starting from ₹499</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1684/1684375.png">
+        <h3>Electrician</h3>
+        <p>Starting from ₹349</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png">
+        <h3>Plumbing</h3>
+        <p>Starting from ₹399</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png">
+        <h3>Car Wash</h3>
+        <p>Starting from ₹599</p>
+      </div>
+
+    </div>
+  </section>
+  <section id="booking" class="booking-section">
+    <h2>Book a Service</h2>
+
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Enter Name" required>
+
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+
+      <select id="service" required>
+        <option value="">Select Service</option>
+        <option>Home Cleaning</option>
+        <option>Salon at Home</option>
+        <option>AC Repair</option>
+        <option>Electrician</option>
+        <option>Plumbing</option>
+        <option>Car Wash</option>
+      </select>
+
+      <input type="date" id="date" required>
+
+      <button type="submit">Confirm Booking</button>
+    </form>
+  </section>
+
+  <section id="bookings" class="booking-list-section">
+    <h2>Your Bookings</h2>
+    <div id="bookingList"></div>
+  </section>
+
+  <section id="login" class="login-section">
+    <h2>User Login</h2>
+
+    <form id="loginForm">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 ServiceHub | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
